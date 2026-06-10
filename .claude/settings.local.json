@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(netstat -ano)",
+      "Bash(python -c \"from database import create_tables; create_tables\\(\\); print\\('DB OK'\\)\")",
+      "Bash(curl -s -X OPTIONS http://localhost:8000/auth/register -H \"Origin: http://localhost:5500\" -H \"Access-Control-Request-Method: POST\" -H \"Access-Control-Request-Headers: Content-Type\" -v)",
+      "Bash(curl -s -X POST http://localhost:8000/auth/register -H \"Content-Type: application/json\" -H \"Origin: http://localhost:5500\" -d '{\"first_name\":\"Test\",\"last_name\":\"User\",\"email\":\"test123@test.com\",\"password\":\"password123\"}')",
+      "Bash(curl -s -X POST http://localhost:8000/auth/login -H \"Content-Type: application/json\" -H \"Origin: http://localhost:5500\" -d '{\"email\":\"test123@test.com\",\"password\":\"password123\"}')"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "smartcv": {
+      "command": ".venv/bin/python",
+      "args": ["mcp_server.py"],
+      "cwd": "backend"
+    }
+  }
+}
